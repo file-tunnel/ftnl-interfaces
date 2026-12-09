@@ -29,7 +29,7 @@ jobs:
           ref: 7c2ff37db3b05ddf1b1c454efcbbdea0f731819a
           path: .deps/api-docs
           persist-credentials: false
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: "22.16.0"
       - run: node .deps/api-docs/tools/validation-parity/parity-tool.mjs --self-test
